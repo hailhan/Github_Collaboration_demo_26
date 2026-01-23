@@ -1,4 +1,4 @@
-*This repository has been modified from the original version created by Sam Cong. Anything below that references "I" is in reference to him, I am simply reproducing the for in-class demo purposes.* 
+*This repository has been modified from the original version created by Sam Cong. Anything below that references "I" is in reference to him, I am simply reproducing this for in-class demo purposes.* 
 
 # Github_Collaboration_Demo
 This repository serves as the in-class demo repository for Lab 3 of UChicago MACS 30112/30122 course. In this lab (see the [shared Google Slide](https://docs.google.com/presentation/d/1WkyTzzeznZiEfB8HYhzcSrzUl3aeXZ7KOtJDDctaB7s/edit?usp=sharing)), I will walk through collaboration using git and github to help students better prepare for their final project. Specifically, I will mainly cover the three main ways of collaboration using git and github: 1) Only Push and Pull (on a Shared Main Branch), 2) Fork and Pull Requests, and 3) Branch and Merge. In addition, I will lay out some additional resources for both topics covered in the lab for reconsolidation and more advanced topics (beyond the scope of this lab) for exploration.
